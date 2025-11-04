@@ -1,0 +1,18 @@
+/* Importaciones primero */
+@import 'animate.css/animate.min.css';
+@import "remixicon/fonts/remixicon.css";
+
+/* Luego las directivas de Tailwind */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+[x-cloak] {
+    display: none;
+}
+
+/* Estilos personalizados para animaciones */
+.animate__rotateIn {
+    animation-duration: 0.5s;
+    animation-fill-mode: both;
+}
